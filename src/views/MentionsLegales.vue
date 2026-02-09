@@ -1,12 +1,12 @@
 <template>
-  <div class="pt-28 pb-20">
+  <div class="pt-20 xs:pt-24 sm:pt-28 pb-14 sm:pb-20">
     <div class="section-container">
       <article class="max-w-4xl mx-auto">
-        <h1 class="section-title mb-10">Mentions légales</h1>
+        <h1 class="section-title mb-6 sm:mb-10">Mentions légales</h1>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">1. Éditeur du site</h2>
-          <ul class="space-y-2 text-gray-600">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">1. Éditeur du site</h2>
+          <ul class="space-y-1.5 sm:space-y-2 text-sm sm:text-base text-gray-600">
             <li><strong>Raison sociale :</strong> ENR 2 FRANCE</li>
             <li><strong>Forme juridique :</strong> SARL</li>
             <li><strong>Capital social :</strong> 7 500 €</li>
@@ -20,9 +20,9 @@
           </ul>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">2. Activité</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">2. Activité</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             ENR 2 FRANCE est un bureau d'études spécialisé en audit énergétique, analyse des facturations
             d'électricité et de gaz, optimisation contractuelle et récupération des trop-perçus auprès
             des fournisseurs d'énergie.
@@ -37,18 +37,18 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">3. Hébergeur</h2>
-          <ul class="space-y-1 text-gray-600">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">3. Hébergeur</h2>
+          <ul class="space-y-1 text-sm sm:text-base text-gray-600">
             <li><strong>Nom :</strong> [À compléter]</li>
             <li><strong>Adresse :</strong> [À compléter]</li>
             <li><strong>Téléphone :</strong> [À compléter]</li>
           </ul>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Responsabilité</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">4. Responsabilité</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             Les analyses et recommandations fournies par ENR 2 FRANCE reposent sur les documents transmis
             par le client et sur la réglementation en vigueur.
           </p>
@@ -58,9 +58,9 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">5. Confidentialité — Données</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">5. Confidentialité — Données</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             ENR 2 FRANCE s'engage à respecter la stricte confidentialité des informations et documents
             transmis par ses clients. Les données collectées sont utilisées exclusivement dans le cadre
             de l'audit énergétique, de l'analyse et des démarches de récupération des trop-perçus.
@@ -72,17 +72,17 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Propriété intellectuelle</h2>
-          <p class="text-gray-600 leading-relaxed">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">6. Propriété intellectuelle</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
             Tous les supports, méthodes, outils d'analyse et documents produits par ENR 2 FRANCE demeurent
             sa propriété exclusive. Toute reproduction ou diffusion sans autorisation écrite préalable est interdite.
           </p>
         </section>
 
         <section>
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">7. Droit applicable</h2>
-          <p class="text-gray-600 leading-relaxed">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">7. Droit applicable</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
             Les présentes mentions légales sont régies par le droit français.
             En cas de litige, compétence est attribuée aux tribunaux du ressort du siège social de la société,
             sauf disposition légale contraire.

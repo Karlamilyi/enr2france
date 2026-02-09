@@ -1,17 +1,17 @@
 <template>
-  <footer class="bg-dark-900 text-gray-400 pt-16 pb-8">
+  <footer class="bg-dark-900 text-gray-400 pt-10 sm:pt-12 md:pt-16 pb-6 sm:pb-8">
     <div class="section-container">
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+      <div class="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-8 sm:mb-12">
         <!-- Brand -->
-        <div class="lg:col-span-1">
-          <router-link to="/" class="inline-block mb-4">
+        <div class="xs:col-span-2 md:col-span-1 lg:col-span-1">
+          <router-link to="/" class="inline-block mb-3 sm:mb-4">
             <img
               src="/logo-enr2france.png"
               alt="ENR 2 FRANCE"
-              class="h-14 w-auto brightness-0 invert"
+              class="h-10 sm:h-12 md:h-14 w-auto brightness-0 invert"
             />
           </router-link>
-          <p class="text-sm leading-relaxed mb-3">
+          <p class="text-xs sm:text-sm leading-relaxed mb-2 sm:mb-3">
             Bureau d'études spécialisé en audit énergétique et détection des surfacturations
             des fournisseurs d'énergie. Expert depuis 1997.
           </p>
@@ -72,9 +72,9 @@
       </div>
 
       <!-- Bottom bar -->
-      <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p class="text-sm">&copy; {{ currentYear }} ENR 2 FRANCE — SARL au capital de 7 500 € — RCS Bobigny 413 736 760</p>
-        <div class="flex items-center gap-6 text-sm">
+      <div class="border-t border-gray-800 pt-6 sm:pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
+        <p class="text-xs sm:text-sm text-center sm:text-left">&copy; {{ currentYear }} ENR 2 FRANCE — SARL au capital de 7 500 € — RCS Bobigny 413 736 760</p>
+        <div class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm">
           <router-link to="/mentions-legales" class="hover:text-primary-400 transition-colors">
             Mentions légales
           </router-link>

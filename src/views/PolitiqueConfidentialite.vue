@@ -1,12 +1,12 @@
 <template>
-  <div class="pt-28 pb-20">
+  <div class="pt-20 xs:pt-24 sm:pt-28 pb-14 sm:pb-20">
     <div class="section-container">
       <article class="max-w-4xl mx-auto">
-        <h1 class="section-title mb-10">Politique de confidentialité</h1>
+        <h1 class="section-title mb-6 sm:mb-10">Politique de confidentialité</h1>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">1. Préambule</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">1. Préambule</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             La société ENR 2 FRANCE, bureau d'études spécialisé en audit et optimisation des factures d'énergie,
             attache une importance particulière à la protection des données personnelles de ses clients,
             partenaires et utilisateurs.
@@ -18,9 +18,9 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">2. Responsable du traitement</h2>
-          <ul class="space-y-1 text-gray-600">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">2. Responsable du traitement</h2>
+          <ul class="space-y-1 text-sm sm:text-base text-gray-600">
             <li><strong>ENR 2 FRANCE</strong></li>
             <li>SARL au capital de 7 500 €</li>
             <li>RCS Bobigny : 413 736 760</li>
@@ -34,9 +34,9 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">3. Données collectées</h2>
-          <p class="text-gray-600 leading-relaxed mb-4">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">3. Données collectées</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-4">
             Dans le cadre de ses activités, ENR 2 FRANCE peut collecter les données suivantes :
           </p>
 
@@ -66,9 +66,9 @@
           </ul>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Finalités de la collecte</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">4. Finalités de la collecte</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             Les données collectées sont utilisées exclusivement pour :
           </p>
           <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
@@ -84,9 +84,9 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">5. Base légale du traitement</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">5. Base légale du traitement</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             Les traitements sont fondés sur :
           </p>
           <ul class="list-disc list-inside space-y-1 text-gray-600">
@@ -96,9 +96,9 @@
           </ul>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Confidentialité et sécurité</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">6. Confidentialité et sécurité</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             ENR 2 FRANCE s'engage à assurer la confidentialité et la sécurité des données transmises.
             Les données sont :
           </p>
@@ -114,17 +114,17 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">7. Durée de conservation</h2>
-          <p class="text-gray-600 leading-relaxed">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">7. Durée de conservation</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
             Les données sont conservées pendant la durée nécessaire à la mission et aux obligations légales,
             puis archivées conformément à la réglementation en vigueur.
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">8. Droits des utilisateurs</h2>
-          <p class="text-gray-600 leading-relaxed mb-3">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">8. Droits des utilisateurs</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed mb-3">
             Conformément au RGPD, vous disposez des droits suivants :
           </p>
           <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
@@ -140,17 +140,17 @@
           </p>
         </section>
 
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">9. Cookies et site internet</h2>
-          <p class="text-gray-600 leading-relaxed">
+        <section class="mb-6 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">9. Cookies et site internet</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
             Le site internet d'ENR 2 FRANCE peut utiliser des cookies à des fins de fonctionnement et de statistiques.
             L'utilisateur peut configurer son navigateur pour refuser les cookies.
           </p>
         </section>
 
         <section>
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">10. Droit applicable</h2>
-          <p class="text-gray-600 leading-relaxed">
+          <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">10. Droit applicable</h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed">
             La présente politique de confidentialité est régie par le droit français.
             En cas de litige, les tribunaux compétents du ressort du siège social seront seuls compétents.
           </p>

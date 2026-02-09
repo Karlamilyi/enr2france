@@ -3,18 +3,18 @@
     class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
     :class="scrolled ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'"
   >
-    <nav class="section-container flex items-center justify-between h-20" aria-label="Navigation principale">
+    <nav class="section-container flex items-center justify-between h-16 sm:h-18 md:h-20" aria-label="Navigation principale">
       <router-link to="/" class="flex items-center gap-2 group" aria-label="ENR 2 FRANCE - Accueil">
         <img
           src="/logo-enr2france.png"
           alt="ENR 2 FRANCE"
-          class="h-12 w-auto transition-all duration-300"
+          class="h-9 xs:h-10 sm:h-11 md:h-12 w-auto transition-all duration-300"
           :class="scrolled ? '' : 'brightness-0 invert'"
         />
       </router-link>
 
       <!-- Desktop Nav -->
-      <ul class="hidden md:flex items-center gap-8">
+      <ul class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8">
         <li v-for="link in navLinks" :key="link.href">
           <a
             :href="link.href"
@@ -25,7 +25,7 @@
           </a>
         </li>
         <li>
-          <a href="/#contact" class="btn-primary text-sm !py-2.5 !px-6">
+          <a href="/#contact" class="btn-primary !text-sm !py-2.5 !px-5 xl:!px-6">
             Audit gratuit
           </a>
         </li>
@@ -33,7 +33,7 @@
 
       <!-- Mobile burger -->
       <button
-        class="md:hidden p-2 rounded-lg"
+        class="lg:hidden p-2 rounded-lg"
         :class="scrolled ? 'text-gray-700' : 'text-white'"
         @click="mobileOpen = !mobileOpen"
         :aria-expanded="mobileOpen"
@@ -55,7 +55,7 @@
       leave-from-class="opacity-100 translate-y-0"
       leave-to-class="opacity-0 -translate-y-2"
     >
-      <div v-if="mobileOpen" class="md:hidden bg-white shadow-xl rounded-b-2xl mx-4 p-6">
+      <div v-if="mobileOpen" class="lg:hidden bg-white shadow-xl rounded-b-2xl mx-2 xs:mx-3 sm:mx-4 p-4 xs:p-5 sm:p-6">
         <ul class="flex flex-col gap-4">
           <li v-for="link in navLinks" :key="link.href">
             <a

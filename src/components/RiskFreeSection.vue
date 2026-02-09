@@ -1,17 +1,17 @@
 <template>
-  <section class="py-20 md:py-28 bg-white">
+  <section class="py-14 sm:py-20 md:py-28 bg-white">
     <div class="section-container">
-      <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="grid lg:grid-cols-2 gap-8 sm:gap-10 lg:gap-12 items-center">
         <!-- Left content -->
         <div>
-          <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Zéro risque</span>
-          <h2 class="section-title mb-6">Une rémunération<br />exclusivement au succès</h2>
-          <p class="text-lg text-gray-600 leading-relaxed mb-4">
+          <span class="inline-block text-primary-600 font-semibold text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4">Zéro risque</span>
+          <h2 class="section-title mb-4 sm:mb-6">Une rémunération<br class="hidden xs:block" />exclusivement au succès</h2>
+          <p class="text-base sm:text-lg text-gray-600 leading-relaxed mb-3 sm:mb-4">
             Notre intervention repose entièrement sur la performance. L'audit est <strong>100&nbsp;% gratuit</strong> :
             nous nous rémunérons uniquement par un pourcentage sur les sommes réellement récupérées à l'issue des procédures.
           </p>
-          <div class="bg-primary-50 border border-primary-100 rounded-xl p-5 mb-6">
-            <p class="text-primary-800 font-semibold text-lg mb-2">
+          <div class="bg-primary-50 border border-primary-100 rounded-xl p-4 sm:p-5 mb-4 sm:mb-6">
+            <p class="text-primary-800 font-semibold text-base sm:text-lg mb-1 sm:mb-2">
               Aucun remboursement obtenu = aucun frais à votre charge.
             </p>
             <p class="text-primary-700 text-sm leading-relaxed">
@@ -19,7 +19,7 @@
               avec un seul objectif commun — récupérer et optimiser chaque euro qui vous est dû.
             </p>
           </div>
-          <p class="text-gray-500 text-sm leading-relaxed mb-8">
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed mb-6 sm:mb-8">
             Nous mettons tout en œuvre, sur les plans technique, administratif et juridique, afin d'obtenir la restitution
             complète des trop-perçus auprès des fournisseurs d'énergie et garantir la défense de vos intérêts
             jusqu'au remboursement final, sans aucun frais pour le client.
@@ -31,16 +31,16 @@
         </div>
 
         <!-- Right highlights -->
-        <div class="space-y-6">
+        <div class="space-y-4 sm:space-y-6">
           <div v-for="(item, index) in highlights" :key="index"
-               class="card flex items-start gap-5 hover:-translate-y-1">
-            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br flex items-center justify-center flex-shrink-0"
+               class="card flex items-start gap-4 sm:gap-5 hover:sm:-translate-y-1">
+            <div class="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-gradient-to-br flex items-center justify-center flex-shrink-0"
                  :class="item.bg">
-              <span class="text-2xl md:text-3xl font-bold font-heading" :class="item.color">{{ item.value }}</span>
+              <span class="text-xl sm:text-2xl md:text-3xl font-bold font-heading" :class="item.color">{{ item.value }}</span>
             </div>
             <div>
-              <h3 class="font-bold text-gray-900 mb-1">{{ item.title }}</h3>
-              <p class="text-sm text-gray-500">{{ item.desc }}</p>
+              <h3 class="font-bold text-gray-900 mb-0.5 sm:mb-1 text-sm sm:text-base">{{ item.title }}</h3>
+              <p class="text-xs sm:text-sm text-gray-500">{{ item.desc }}</p>
             </div>
           </div>
         </div>
