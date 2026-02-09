@@ -28,14 +28,14 @@
       </div>
 
       <!-- Bottom tagline -->
-      <div class="flex flex-col xs:flex-row items-center justify-center gap-4 xs:gap-5 sm:gap-6 md:gap-12">
-        <div v-for="(tag, index) in taglines" :key="index" class="flex items-center gap-2 sm:gap-3">
-          <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-primary-100 flex items-center justify-center">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-6 md:gap-10 max-w-2xl mx-auto">
+        <div v-for="(tag, index) in taglines" :key="index" class="flex sm:flex-col items-center sm:items-center gap-3 sm:gap-2 bg-white sm:bg-transparent rounded-xl sm:rounded-none px-4 py-3 sm:p-0 shadow-sm sm:shadow-none">
+          <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-primary-100 flex items-center justify-center flex-shrink-0">
             <svg class="w-4 h-4 sm:w-5 sm:h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
             </svg>
           </div>
-          <span class="font-heading font-semibold text-gray-800 text-sm sm:text-base">{{ tag }}</span>
+          <span class="font-heading font-semibold text-gray-800 text-sm sm:text-base sm:text-center">{{ tag }}</span>
         </div>
       </div>
     </div>
