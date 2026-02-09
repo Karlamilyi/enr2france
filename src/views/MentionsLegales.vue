@@ -40,9 +40,11 @@
         <section class="mb-6 sm:mb-10">
           <h2 class="text-xl sm:text-2xl font-bold font-heading text-gray-900 mb-3 sm:mb-4">3. Hébergeur</h2>
           <ul class="space-y-1 text-sm sm:text-base text-gray-600">
-            <li><strong>Nom :</strong> [À compléter]</li>
-            <li><strong>Adresse :</strong> [À compléter]</li>
-            <li><strong>Téléphone :</strong> [À compléter]</li>
+            <li><strong>Nom :</strong> OVHcloud</li>
+            <li><strong>Raison sociale :</strong> OVH SAS</li>
+            <li><strong>Adresse :</strong> 2 rue Kellermann, 59100 Roubaix, France</li>
+            <li><strong>Téléphone :</strong> 1007 (depuis la France)</li>
+            <li><strong>Site web :</strong> <a href="https://www.ovhcloud.com" target="_blank" rel="noopener noreferrer" class="text-primary-600 hover:underline">www.ovhcloud.com</a></li>
           </ul>
         </section>
 
