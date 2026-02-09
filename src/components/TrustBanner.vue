@@ -16,10 +16,11 @@
 <script setup>
 const clients = [
   'Collectivités',
-  'PME',
-  'ETI',
+  'Communes',
+  'PME & ETI',
   'Industrie',
   'Commerce',
   'Santé',
+  'Immobilier',
 ]
 </script>

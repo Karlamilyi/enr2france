@@ -4,13 +4,13 @@
     :class="scrolled ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'"
   >
     <nav class="section-container flex items-center justify-between h-20" aria-label="Navigation principale">
-      <router-link to="/" class="flex items-center gap-2 group" aria-label="ENR2France - Accueil">
-        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center">
-          <span class="text-white font-bold text-sm">E2F</span>
-        </div>
-        <span class="text-xl font-heading font-bold" :class="scrolled ? 'text-gray-900' : 'text-white'">
-          ENR<span class="text-primary-500">2</span>France
-        </span>
+      <router-link to="/" class="flex items-center gap-2 group" aria-label="ENR 2 FRANCE - Accueil">
+        <img
+          src="/logo-enr2france.png"
+          alt="ENR 2 FRANCE"
+          class="h-12 w-auto transition-all duration-300"
+          :class="scrolled ? '' : 'brightness-0 invert'"
+        />
       </router-link>
 
       <!-- Desktop Nav -->

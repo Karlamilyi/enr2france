@@ -4,17 +4,20 @@
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
         <!-- Brand -->
         <div class="lg:col-span-1">
-          <router-link to="/" class="flex items-center gap-2 mb-4">
-            <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-primary-500 to-accent-600 flex items-center justify-center">
-              <span class="text-white font-bold text-sm">E2F</span>
-            </div>
-            <span class="text-xl font-heading font-bold text-white">
-              ENR<span class="text-primary-400">2</span>France
-            </span>
+          <router-link to="/" class="inline-block mb-4">
+            <img
+              src="/logo-enr2france.png"
+              alt="ENR 2 FRANCE"
+              class="h-14 w-auto brightness-0 invert"
+            />
           </router-link>
-          <p class="text-sm leading-relaxed">
-            ENR2France — Expert en audit de factures énergétiques pour les collectivités et les entreprises.
-            Récupérez vos trop-perçus et optimisez vos contrats d'énergie.
+          <p class="text-sm leading-relaxed mb-3">
+            Bureau d'études spécialisé en audit énergétique et détection des surfacturations
+            des fournisseurs d'énergie. Expert depuis 1997.
+          </p>
+          <p class="text-xs text-gray-500">
+            77 bis rue Robespierre<br />
+            93100 Montreuil — France
           </p>
         </div>
 
@@ -23,13 +26,14 @@
           <h4 class="text-white font-heading font-semibold mb-4">Services</h4>
           <ul class="space-y-2 text-sm">
             <li><a href="/#services" class="hover:text-primary-400 transition-colors">Audit énergétique</a></li>
+            <li><a href="/#services" class="hover:text-primary-400 transition-colors">Détection d'anomalies</a></li>
             <li><a href="/#services" class="hover:text-primary-400 transition-colors">Récupération trop-perçus</a></li>
             <li><a href="/#services" class="hover:text-primary-400 transition-colors">Optimisation contrats</a></li>
-            <li><a href="/#services" class="hover:text-primary-400 transition-colors">Détection d'erreurs</a></li>
+            <li><a href="/#services" class="hover:text-primary-400 transition-colors">Courtage en énergie</a></li>
           </ul>
         </div>
 
-        <!-- Liens utiles -->
+        <!-- Navigation -->
         <div>
           <h4 class="text-white font-heading font-semibold mb-4">Navigation</h4>
           <ul class="space-y-2 text-sm">
@@ -44,15 +48,23 @@
         <!-- Contact -->
         <div>
           <h4 class="text-white font-heading font-semibold mb-4">Contact</h4>
-          <ul class="space-y-2 text-sm">
+          <ul class="space-y-3 text-sm">
             <li>
-              <a href="mailto:contact@enr2france.fr" class="hover:text-primary-400 transition-colors">
-                contact@enr2france.fr
+              <a href="mailto:direction@enr2france.com" class="hover:text-primary-400 transition-colors flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                direction@enr2france.com
               </a>
             </li>
             <li>
-              <a href="tel:+33100000000" class="hover:text-primary-400 transition-colors">
-                01 00 00 00 00
+              <a href="tel:+33985053900" class="hover:text-primary-400 transition-colors flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                09 85 05 39 00
+              </a>
+            </li>
+            <li>
+              <a href="tel:+33699278427" class="hover:text-primary-400 transition-colors flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                06 99 27 84 27
               </a>
             </li>
           </ul>
@@ -61,7 +73,7 @@
 
       <!-- Bottom bar -->
       <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
-        <p class="text-sm">&copy; {{ currentYear }} ENR2France. Tous droits réservés.</p>
+        <p class="text-sm">&copy; {{ currentYear }} ENR 2 FRANCE — SARL au capital de 7 500 € — RCS Bobigny 413 736 760</p>
         <div class="flex items-center gap-6 text-sm">
           <router-link to="/mentions-legales" class="hover:text-primary-400 transition-colors">
             Mentions légales

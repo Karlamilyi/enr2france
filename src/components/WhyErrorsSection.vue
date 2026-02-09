@@ -6,7 +6,7 @@
         <div>
           <span class="inline-block text-primary-300 font-semibold text-sm uppercase tracking-wider mb-4">Le constat</span>
           <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold font-heading text-white mb-6">
-            Pourquoi tant d'erreurs passent inaperçues ?
+            Pourquoi tant d'erreurs passent‑elles inaperçues ?
           </h2>
 
           <ul class="space-y-4">
@@ -22,16 +22,34 @@
         </div>
 
         <!-- Right CTA -->
-        <div class="bg-white/5 backdrop-blur-sm rounded-3xl border border-white/10 p-8 md:p-10 text-center">
-          <div class="text-5xl mb-6">💡</div>
-          <h3 class="text-2xl font-bold font-heading text-white mb-4">C'est là que nous intervenons</h3>
-          <p class="text-gray-300 mb-8 leading-relaxed">
-            Nous avons les outils, l'expertise et le temps pour traquer chaque erreur sur vos factures d'énergie.
-            Notre technologie d'audit combinée à l'expertise de nos analystes vous garantit un résultat optimal.
+        <div class="bg-white/5 backdrop-blur-sm rounded-3xl border border-white/10 p-8 md:p-10">
+          <div class="text-center mb-8">
+            <div class="text-5xl mb-4">💡</div>
+            <h3 class="text-2xl font-bold font-heading text-white mb-4">C'est précisément là que nous intervenons</h3>
+          </div>
+
+          <p class="text-gray-300 mb-5 leading-relaxed">
+            ENR&nbsp;2&nbsp;FRANCE dispose d'outils technologiques avancés et a développé un <strong class="text-white">logiciel unique en France</strong>,
+            capable de détecter les erreurs techniques et légales présentes dans les facturations énergétiques.
           </p>
-          <a href="#contact" class="btn-primary !bg-white !text-primary-700 hover:!bg-gray-100">
-            Lancer mon audit gratuit
-          </a>
+
+          <p class="text-gray-300 mb-5 leading-relaxed">
+            Associant expertise technique, juridique et maîtrise du marché de l'énergie, nos équipes disposent
+            du temps et des moyens nécessaires pour analyser en profondeur vos factures et traquer chaque anomalie.
+          </p>
+
+          <div class="bg-white/10 rounded-xl p-5 mb-8">
+            <p class="text-white font-medium text-sm leading-relaxed">
+              🎯 <strong>Notre mission</strong> : identifier, corriger et récupérer chaque euro indûment facturé,
+              tout en sécurisant durablement vos contrats et vos prochaines facturations.
+            </p>
+          </div>
+
+          <div class="text-center">
+            <a href="#contact" class="btn-primary !bg-white !text-primary-700 hover:!bg-gray-100">
+              Lancer mon audit gratuit
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -40,11 +58,11 @@
 
 <script setup>
 const reasons = [
-  'Manque chronique de temps et de moyens',
-  'Outils de contrôle spécifiques très onéreux',
-  'Complexité des formats de factures',
-  'Modifications fréquentes des tarifications',
-  'Paiements automatiques non vérifiés',
-  'Manque de clarté des fournisseurs d\'énergie',
+  'Manque chronique de temps et de ressources internes',
+  'Outils de contrôle spécialisés souvent coûteux et complexes',
+  'Formats de facturation énergétiques difficiles à décrypter',
+  'Évolutions fréquentes des grilles tarifaires et réglementaires',
+  'Paiements automatisés rarement vérifiés en détail',
+  'Manque de lisibilité et de transparence de certains fournisseurs',
 ]
 </script>

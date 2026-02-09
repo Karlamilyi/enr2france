@@ -25,11 +25,11 @@ import ClientsSection from '../components/ClientsSection.vue'
 import ContactSection from '../components/ContactSection.vue'
 
 useHead({
-  title: 'ENR2France — Audit de factures énergétiques | Économisez jusqu\'à 30%',
+  title: 'ENR 2 FRANCE — Audit de factures énergétiques | Économisez jusqu\'à 30%',
   meta: [
-    { name: 'description', content: 'ENR2France analyse vos factures de gaz et d\'électricité des 5 dernières années pour identifier les erreurs et vous faire économiser jusqu\'à 30%. Audit gratuit et sans engagement.' },
-    { property: 'og:title', content: 'ENR2France — Audit de factures énergétiques' },
-    { property: 'og:description', content: 'Récupérez jusqu\'à 30% sur vos factures d\'énergie des 5 dernières années. Audit gratuit et sans engagement.' },
+    { name: 'description', content: 'ENR 2 FRANCE, bureau d\'études spécialisé en audit énergétique depuis 1997. Nous analysons vos factures d\'électricité et de gaz des 5 dernières années pour identifier les erreurs, récupérer les trop-perçus et optimiser vos contrats. Audit gratuit et sans engagement.' },
+    { property: 'og:title', content: 'ENR 2 FRANCE — Expert en audit de factures énergétiques' },
+    { property: 'og:description', content: 'Récupérez jusqu\'à 30% sur vos factures d\'énergie. Bureau d\'études spécialisé en audit énergétique depuis 1997. Audit gratuit et rémunération au succès.' },
   ],
 })
 </script>

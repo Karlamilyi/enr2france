@@ -6,7 +6,9 @@
         <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Contact</span>
         <h2 class="section-title mb-4">Prêt à récupérer vos trop-perçus ?</h2>
         <p class="section-subtitle mx-auto">
-          Demandez votre audit gratuit et sans engagement. Nos experts analysent vos factures et vous présentent le potentiel d'économies.
+          Demandez votre audit gratuit et sans engagement. Nos experts et nos avocats analysent vos factures
+          d'électricité et de gaz, identifient les anomalies de facturation et vous présentent clairement
+          le potentiel de remboursements et d'optimisation tarifaire.
         </p>
       </div>
 
@@ -14,7 +16,11 @@
         <!-- Form -->
         <div class="lg:col-span-3">
           <form @submit.prevent="handleSubmit" class="card !p-8 md:!p-10">
-            <h3 class="text-2xl font-bold font-heading text-gray-900 mb-8">Demandez votre audit gratuit</h3>
+            <h3 class="text-2xl font-bold font-heading text-gray-900 mb-2">Demandez votre audit gratuit</h3>
+            <p class="text-gray-500 text-sm mb-8">
+              Un simple envoi de vos factures peut révéler des milliers d'euros récupérables.
+              Confiez-nous votre audit et découvrez ce que vos fournisseurs vous doivent réellement.
+            </p>
 
             <div class="grid md:grid-cols-2 gap-6 mb-6">
               <div>
@@ -87,16 +93,25 @@
               </label>
             </div>
 
-            <button type="submit" class="btn-primary w-full text-lg" :disabled="submitted">
-              <template v-if="!submitted">
-                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                Demander mon audit gratuit
+            <button type="submit" class="btn-primary w-full text-lg" :disabled="submitted || sending">
+              <template v-if="sending">
+                <svg class="w-5 h-5 mr-2 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"/></svg>
+                Envoi en cours…
               </template>
-              <template v-else>
+              <template v-else-if="submitted">
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
                 Demande envoyée !
               </template>
+              <template v-else>
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Demander mon audit gratuit
+              </template>
             </button>
+
+            <!-- Error message -->
+            <p v-if="error" class="mt-4 text-sm text-red-600 text-center font-medium">
+              ⚠️ Une erreur est survenue lors de l'envoi. Veuillez réessayer ou nous contacter directement par email.
+            </p>
           </form>
         </div>
 
@@ -108,7 +123,7 @@
               <span>📄</span> Documents utiles
             </h3>
             <p class="text-gray-600 text-sm leading-relaxed">
-              Vos factures d'énergie (gaz et/ou électricité) et contrats fournisseurs des 5 dernières années nous seront utiles.
+              Vos factures d'énergie (gaz et/ou électricité) et contrats fournisseurs des dernières années nous seront utiles.
               Vous pourrez nous les transmettre après notre premier échange.
             </p>
           </div>
@@ -117,24 +132,30 @@
           <div class="card !bg-white">
             <h3 class="text-lg font-bold font-heading text-gray-900 mb-4">Contactez-nous directement</h3>
             <div class="space-y-4">
-              <a href="mailto:contact@enr2france.fr" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
+              <a href="mailto:direction@enr2france.com" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
                 <div class="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
                   <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                 </div>
-                <span class="text-sm font-medium">contact@enr2france.fr</span>
+                <span class="text-sm font-medium">direction@enr2france.com</span>
               </a>
-              <a href="tel:+33100000000" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
+              <a href="tel:+33985053900" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
                 <div class="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
                   <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                 </div>
-                <span class="text-sm font-medium">01 00 00 00 00</span>
+                <span class="text-sm font-medium">09 85 05 39 00</span>
+              </a>
+              <a href="tel:+33699278427" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                </div>
+                <span class="text-sm font-medium">06 99 27 84 27</span>
               </a>
             </div>
           </div>
 
           <!-- Why choose us -->
           <div class="card !bg-gradient-to-br !from-primary-600 !to-accent-700 !border-0 text-white">
-            <h3 class="text-lg font-bold font-heading mb-4">Pourquoi choisir ENR2France ?</h3>
+            <h3 class="text-lg font-bold font-heading mb-4">Pourquoi choisir ENR&nbsp;2&nbsp;FRANCE ?</h3>
             <ul class="space-y-3">
               <li v-for="(reason, index) in reasons" :key="index" class="flex items-center gap-3">
                 <svg class="w-5 h-5 text-primary-200 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
@@ -150,8 +171,16 @@
 
 <script setup>
 import { ref, reactive } from 'vue'
+import emailjs from '@emailjs/browser'
+
+const EMAILJS_SERVICE_ID  = import.meta.env.VITE_EMAILJS_SERVICE_ID
+const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID
+const EMAILJS_PUBLIC_KEY   = import.meta.env.VITE_EMAILJS_PUBLIC_KEY
 
 const submitted = ref(false)
+const sending = ref(false)
+const error = ref(false)
+
 const form = reactive({
   fullName: '',
   organization: '',
@@ -162,19 +191,41 @@ const form = reactive({
 })
 
 const reasons = [
-  'Audit 100% gratuit et sans engagement',
-  'Rémunération au succès uniquement',
-  'Plus de 500 audits réalisés',
-  'Experts certifiés en énergie',
-  'Accompagnement de A à Z',
+  'Audit 100 % gratuit',
+  'Sans engagement',
+  'Rémunération uniquement au succès',
+  "Jusqu'à 5 ans de surfacturations récupérables",
+  'Expert en audit énergétique depuis 1997',
+  'Logiciel de détection unique en France',
 ]
 
-function handleSubmit() {
-  // In production, send to API / email service
-  submitted.value = true
-  setTimeout(() => {
-    submitted.value = false
+async function handleSubmit() {
+  if (sending.value) return
+  sending.value = true
+  error.value = false
+
+  try {
+    await emailjs.send(
+      EMAILJS_SERVICE_ID,
+      EMAILJS_TEMPLATE_ID,
+      {
+        from_name: form.fullName,
+        organization: form.organization,
+        reply_to: form.email,
+        phone: form.phone || 'Non renseigné',
+        message: form.message,
+      },
+      EMAILJS_PUBLIC_KEY,
+    )
+    submitted.value = true
     Object.assign(form, { fullName: '', organization: '', email: '', phone: '', message: '', consent: false })
-  }, 5000)
+    setTimeout(() => { submitted.value = false }, 6000)
+  } catch (err) {
+    console.error('EmailJS error:', err)
+    error.value = true
+    setTimeout(() => { error.value = false }, 5000)
+  } finally {
+    sending.value = false
+  }
 }
 </script>

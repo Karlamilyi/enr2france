@@ -1,87 +1,91 @@
 <template>
   <div class="pt-28 pb-20">
     <div class="section-container">
-      <article class="max-w-4xl mx-auto prose prose-lg prose-gray">
-        <h1 class="section-title mb-8">Mentions légales</h1>
+      <article class="max-w-4xl mx-auto">
+        <h1 class="section-title mb-10">Mentions légales</h1>
 
         <section class="mb-10">
           <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">1. Éditeur du site</h2>
-          <p>
-            Le site <strong>enr2france.fr</strong> est édité par la société <strong>ENR2France</strong>.
-          </p>
-          <ul class="list-disc list-inside space-y-1 text-gray-600">
-            <li><strong>Raison sociale :</strong> ENR2France</li>
-            <li><strong>Forme juridique :</strong> [À compléter — ex : SAS, SARL]</li>
-            <li><strong>Capital social :</strong> [À compléter]</li>
-            <li><strong>Siège social :</strong> [Adresse à compléter]</li>
-            <li><strong>SIRET :</strong> [À compléter]</li>
-            <li><strong>RCS :</strong> [À compléter]</li>
-            <li><strong>Numéro de TVA intracommunautaire :</strong> [À compléter]</li>
-            <li><strong>Directeur de la publication :</strong> [Nom à compléter]</li>
-            <li><strong>Email :</strong> <a href="mailto:contact@enr2france.fr" class="text-primary-600 hover:underline">contact@enr2france.fr</a></li>
-            <li><strong>Téléphone :</strong> [À compléter]</li>
+          <ul class="space-y-2 text-gray-600">
+            <li><strong>Raison sociale :</strong> ENR 2 FRANCE</li>
+            <li><strong>Forme juridique :</strong> SARL</li>
+            <li><strong>Capital social :</strong> 7 500 €</li>
+            <li><strong>Siège social :</strong> 77 bis rue Robespierre, 93100 Montreuil — France</li>
+            <li><strong>RCS :</strong> Bobigny 413 736 760</li>
+            <li><strong>SIRET :</strong> 413 736 760 00021</li>
+            <li><strong>Représentant légal :</strong> Monsieur Alain Jean-Pierre Sayada, Gérant</li>
+            <li><strong>Téléphone :</strong> <a href="tel:+33985053900" class="text-primary-600 hover:underline">09 85 05 39 00</a></li>
+            <li><strong>Mobile :</strong> <a href="tel:+33699278427" class="text-primary-600 hover:underline">06 99 27 84 27</a></li>
+            <li><strong>Email :</strong> <a href="mailto:direction@enr2france.com" class="text-primary-600 hover:underline">direction@enr2france.com</a></li>
           </ul>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">2. Hébergeur</h2>
-          <ul class="list-disc list-inside space-y-1 text-gray-600">
-            <li><strong>Nom :</strong> [À compléter — ex : OVH, Vercel, Netlify]</li>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">2. Activité</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            ENR 2 FRANCE est un bureau d'études spécialisé en audit énergétique, analyse des facturations
+            d'électricité et de gaz, optimisation contractuelle et récupération des trop-perçus auprès
+            des fournisseurs d'énergie.
+          </p>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            ENR 2 FRANCE est aussi courtier en énergie, travaillant avec l'ensemble des fournisseurs
+            français et européens.
+          </p>
+          <p class="text-gray-600 leading-relaxed">
+            La société accompagne entreprises, collectivités et institutions afin d'identifier les anomalies
+            de facturation, d'optimiser les contrats énergétiques et de récupérer les sommes indûment facturées.
+          </p>
+        </section>
+
+        <section class="mb-10">
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">3. Hébergeur</h2>
+          <ul class="space-y-1 text-gray-600">
+            <li><strong>Nom :</strong> [À compléter]</li>
             <li><strong>Adresse :</strong> [À compléter]</li>
             <li><strong>Téléphone :</strong> [À compléter]</li>
           </ul>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">3. Propriété intellectuelle</h2>
-          <p class="text-gray-600 leading-relaxed">
-            L'ensemble du contenu de ce site (textes, images, graphismes, logos, icônes, vidéos, sons, logiciels, etc.)
-            est la propriété exclusive de ENR2France ou de ses partenaires et est protégé par les lois françaises et
-            internationales relatives à la propriété intellectuelle.
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Responsabilité</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            Les analyses et recommandations fournies par ENR 2 FRANCE reposent sur les documents transmis
+            par le client et sur la réglementation en vigueur.
           </p>
-          <p class="text-gray-600 leading-relaxed mt-3">
-            Toute reproduction, représentation, modification, publication, adaptation, totale ou partielle, de l'un
-            quelconque de ces éléments, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation
-            écrite préalable de ENR2France.
+          <p class="text-gray-600 leading-relaxed">
+            La société est tenue à une obligation de moyens et met en œuvre toutes les diligences nécessaires
+            pour la bonne exécution de sa mission.
           </p>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Limitation de responsabilité</h2>
-          <p class="text-gray-600 leading-relaxed">
-            ENR2France s'efforce d'assurer au mieux l'exactitude et la mise à jour des informations diffusées sur ce site.
-            Toutefois, ENR2France ne peut garantir l'exactitude, la précision ou l'exhaustivité des informations mises à
-            disposition sur ce site.
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">5. Confidentialité — Données</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            ENR 2 FRANCE s'engage à respecter la stricte confidentialité des informations et documents
+            transmis par ses clients. Les données collectées sont utilisées exclusivement dans le cadre
+            de l'audit énergétique, de l'analyse et des démarches de récupération des trop-perçus.
           </p>
-          <p class="text-gray-600 leading-relaxed mt-3">
-            ENR2France décline toute responsabilité pour toute imprécision, inexactitude ou omission portant sur des
-            informations disponibles sur le site, ainsi que pour tout dommage résultant d'une intrusion frauduleuse d'un
-            tiers ayant entraîné une modification des informations mises à disposition.
-          </p>
-        </section>
-
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">5. Liens hypertextes</h2>
           <p class="text-gray-600 leading-relaxed">
-            Le site peut contenir des liens vers d'autres sites internet. ENR2France n'exerce aucun contrôle sur ces
-            sites et n'assume aucune responsabilité quant à leur contenu. La présence de ces liens ne saurait engager
-            la responsabilité de ENR2France.
+            Conformément au RGPD et à la loi Informatique et Libertés, vous disposez d'un droit d'accès,
+            de rectification et de suppression des données vous concernant sur simple demande à :
+            <a href="mailto:direction@enr2france.com" class="text-primary-600 hover:underline">direction@enr2france.com</a>.
           </p>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Cookies</h2>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Propriété intellectuelle</h2>
           <p class="text-gray-600 leading-relaxed">
-            Le site peut utiliser des cookies pour améliorer l'expérience utilisateur. Pour en savoir plus, consultez notre
-            <router-link to="/politique-de-confidentialite" class="text-primary-600 hover:underline">politique de confidentialité</router-link>.
+            Tous les supports, méthodes, outils d'analyse et documents produits par ENR 2 FRANCE demeurent
+            sa propriété exclusive. Toute reproduction ou diffusion sans autorisation écrite préalable est interdite.
           </p>
         </section>
 
         <section>
           <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">7. Droit applicable</h2>
           <p class="text-gray-600 leading-relaxed">
-            Les présentes mentions légales sont régies par le droit français. En cas de litige, les tribunaux français
-            seront seuls compétents.
+            Les présentes mentions légales sont régies par le droit français.
+            En cas de litige, compétence est attribuée aux tribunaux du ressort du siège social de la société,
+            sauf disposition légale contraire.
           </p>
         </section>
       </article>
@@ -93,9 +97,9 @@
 import { useHead } from '@unhead/vue'
 
 useHead({
-  title: 'Mentions légales — ENR2France',
+  title: 'Mentions légales — ENR 2 FRANCE',
   meta: [
-    { name: 'description', content: 'Mentions légales du site ENR2France, expert en audit de factures énergétiques.' },
+    { name: 'description', content: 'Mentions légales du site ENR 2 FRANCE, bureau d\'études spécialisé en audit de factures énergétiques. SARL au capital de 7 500 € — RCS Bobigny 413 736 760.' },
     { name: 'robots', content: 'noindex, follow' },
   ],
 })

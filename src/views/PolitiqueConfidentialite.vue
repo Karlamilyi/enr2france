@@ -1,139 +1,158 @@
 <template>
   <div class="pt-28 pb-20">
     <div class="section-container">
-      <article class="max-w-4xl mx-auto prose prose-lg prose-gray">
-        <h1 class="section-title mb-8">Politique de confidentialité</h1>
-
-        <p class="text-gray-600 leading-relaxed mb-8">
-          <strong>Dernière mise à jour :</strong> Février 2026
-        </p>
+      <article class="max-w-4xl mx-auto">
+        <h1 class="section-title mb-10">Politique de confidentialité</h1>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">1. Introduction</h2>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">1. Préambule</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            La société ENR 2 FRANCE, bureau d'études spécialisé en audit et optimisation des factures d'énergie,
+            attache une importance particulière à la protection des données personnelles de ses clients,
+            partenaires et utilisateurs.
+          </p>
           <p class="text-gray-600 leading-relaxed">
-            La société ENR2France, soucieuse du respect de la vie privée de ses utilisateurs, s'engage à protéger
-            les informations personnelles collectées et traitées via le site <strong>enr2france.fr</strong>,
-            conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés.
+            La présente politique de confidentialité a pour objectif d'informer sur la manière dont les données
+            sont collectées, utilisées et protégées conformément au Règlement Général sur la Protection des
+            Données (RGPD) et à la législation française en vigueur.
           </p>
         </section>
 
         <section class="mb-10">
           <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">2. Responsable du traitement</h2>
-          <p class="text-gray-600 leading-relaxed">
-            Le responsable du traitement des données à caractère personnel est :
-          </p>
-          <ul class="list-disc list-inside space-y-1 text-gray-600 mt-3">
-            <li><strong>ENR2France</strong></li>
-            <li>Adresse : [À compléter]</li>
-            <li>Email : <a href="mailto:contact@enr2france.fr" class="text-primary-600 hover:underline">contact@enr2france.fr</a></li>
+          <ul class="space-y-1 text-gray-600">
+            <li><strong>ENR 2 FRANCE</strong></li>
+            <li>SARL au capital de 7 500 €</li>
+            <li>RCS Bobigny : 413 736 760</li>
+            <li>Siège social : 77 bis rue Robespierre, 93100 Montreuil — France</li>
+            <li>Email : <a href="mailto:direction@enr2france.com" class="text-primary-600 hover:underline">direction@enr2france.com</a></li>
+            <li>Téléphone : <a href="tel:+33985053900" class="text-primary-600 hover:underline">09 85 05 39 00</a></li>
           </ul>
+          <p class="text-gray-600 mt-3">
+            Le responsable du traitement des données est :
+            <strong>Monsieur Alain Jean-Pierre Sayada — Gérant</strong>
+          </p>
         </section>
 
         <section class="mb-10">
           <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">3. Données collectées</h2>
-          <p class="text-gray-600 leading-relaxed">
-            Nous collectons les données personnelles suivantes lorsque vous utilisez notre formulaire de contact :
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Dans le cadre de ses activités, ENR 2 FRANCE peut collecter les données suivantes :
           </p>
-          <ul class="list-disc list-inside space-y-1 text-gray-600 mt-3">
-            <li>Nom et prénom</li>
-            <li>Nom de l'organisation</li>
-            <li>Adresse email professionnelle</li>
-            <li>Numéro de téléphone (facultatif)</li>
-            <li>Contenu de votre message</li>
+
+          <h3 class="text-lg font-semibold text-gray-800 mb-2">Données d'identification</h3>
+          <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
+            <li>Nom, prénom</li>
+            <li>Fonction</li>
+            <li>Société</li>
+            <li>Adresse</li>
+            <li>Téléphone</li>
+            <li>Email professionnel</li>
+          </ul>
+
+          <h3 class="text-lg font-semibold text-gray-800 mb-2">Données contractuelles et énergétiques</h3>
+          <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
+            <li>Factures d'électricité et de gaz</li>
+            <li>Contrats d'énergie</li>
+            <li>Données de consommation</li>
+            <li>Informations techniques liées aux installations</li>
+          </ul>
+
+          <h3 class="text-lg font-semibold text-gray-800 mb-2">Données administratives</h3>
+          <ul class="list-disc list-inside space-y-1 text-gray-600">
+            <li>Correspondances</li>
+            <li>Mandats et lettres de mission</li>
+            <li>Données nécessaires aux démarches de récupération des trop-perçus</li>
           </ul>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Finalités du traitement</h2>
-          <p class="text-gray-600 leading-relaxed">
-            Les données collectées sont utilisées aux fins suivantes :
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">4. Finalités de la collecte</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            Les données collectées sont utilisées exclusivement pour :
           </p>
-          <ul class="list-disc list-inside space-y-1 text-gray-600 mt-3">
-            <li>Répondre à vos demandes de renseignements et de devis</li>
-            <li>Réaliser les audits énergétiques demandés</li>
-            <li>Vous recontacter dans le cadre de votre demande d'audit gratuit</li>
-            <li>Améliorer nos services et notre site internet</li>
+          <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
+            <li>Réaliser les audits énergétiques</li>
+            <li>Identifier les anomalies de facturation</li>
+            <li>Optimiser les contrats d'énergie</li>
+            <li>Effectuer les démarches de réclamation et de récupération des trop-perçus</li>
+            <li>Assurer le suivi client et la gestion contractuelle</li>
+            <li>Respecter les obligations légales et réglementaires</li>
           </ul>
+          <p class="text-gray-600 font-medium">
+            Aucune donnée n'est vendue ni cédée à des tiers à des fins commerciales.
+          </p>
         </section>
 
         <section class="mb-10">
           <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">5. Base légale du traitement</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            Les traitements sont fondés sur :
+          </p>
+          <ul class="list-disc list-inside space-y-1 text-gray-600">
+            <li>L'exécution d'un contrat ou d'une mission confiée à ENR 2 FRANCE</li>
+            <li>L'intérêt légitime lié à l'optimisation et la récupération des facturations</li>
+            <li>Le respect des obligations légales et réglementaires</li>
+          </ul>
+        </section>
+
+        <section class="mb-10">
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Confidentialité et sécurité</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
+            ENR 2 FRANCE s'engage à assurer la confidentialité et la sécurité des données transmises.
+            Les données sont :
+          </p>
+          <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
+            <li>Stockées de manière sécurisée</li>
+            <li>Accessibles uniquement aux personnes habilitées</li>
+            <li>Protégées contre tout accès non autorisé</li>
+          </ul>
           <p class="text-gray-600 leading-relaxed">
-            Le traitement de vos données repose sur votre <strong>consentement</strong> (article 6.1.a du RGPD),
-            que vous exprimez en cochant la case d'acceptation dans notre formulaire de contact, ainsi que sur
-            l'<strong>intérêt légitime</strong> de ENR2France à répondre à vos demandes (article 6.1.f du RGPD).
+            Lorsque nécessaire, certaines informations peuvent être transmises à des avocats partenaires,
+            fournisseurs d'énergie ou administrations et organismes compétents, uniquement dans le cadre
+            strict de la mission confiée.
           </p>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">6. Durée de conservation</h2>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">7. Durée de conservation</h2>
           <p class="text-gray-600 leading-relaxed">
-            Vos données personnelles sont conservées pour une durée maximale de <strong>3 ans</strong> à compter
-            de votre dernière interaction avec ENR2France, sauf obligation légale de conservation plus longue.
+            Les données sont conservées pendant la durée nécessaire à la mission et aux obligations légales,
+            puis archivées conformément à la réglementation en vigueur.
           </p>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">7. Destinataires des données</h2>
-          <p class="text-gray-600 leading-relaxed">
-            Vos données personnelles sont destinées exclusivement aux équipes de ENR2France en charge du
-            traitement de votre demande. Elles ne sont en aucun cas cédées, vendues ou louées à des tiers.
-          </p>
-        </section>
-
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">8. Vos droits</h2>
-          <p class="text-gray-600 leading-relaxed">
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">8. Droits des utilisateurs</h2>
+          <p class="text-gray-600 leading-relaxed mb-3">
             Conformément au RGPD, vous disposez des droits suivants :
           </p>
-          <ul class="list-disc list-inside space-y-1 text-gray-600 mt-3">
-            <li><strong>Droit d'accès :</strong> obtenir la confirmation que des données vous concernant sont traitées et en obtenir une copie</li>
-            <li><strong>Droit de rectification :</strong> faire corriger des données inexactes ou incomplètes</li>
-            <li><strong>Droit à l'effacement :</strong> demander la suppression de vos données</li>
-            <li><strong>Droit à la limitation :</strong> demander la limitation du traitement de vos données</li>
-            <li><strong>Droit à la portabilité :</strong> recevoir vos données dans un format structuré et couramment utilisé</li>
-            <li><strong>Droit d'opposition :</strong> vous opposer au traitement de vos données</li>
-            <li><strong>Droit de retrait du consentement :</strong> retirer votre consentement à tout moment</li>
+          <ul class="list-disc list-inside space-y-1 text-gray-600 mb-4">
+            <li><strong>Droit d'accès</strong> à vos données</li>
+            <li><strong>Droit de rectification</strong></li>
+            <li><strong>Droit d'opposition</strong></li>
+            <li><strong>Droit à l'effacement</strong></li>
+            <li><strong>Droit à la limitation</strong> du traitement</li>
           </ul>
-          <p class="text-gray-600 leading-relaxed mt-4">
-            Pour exercer vos droits, contactez-nous à l'adresse :
-            <a href="mailto:contact@enr2france.fr" class="text-primary-600 hover:underline">contact@enr2france.fr</a>.
-          </p>
-          <p class="text-gray-600 leading-relaxed mt-3">
-            Vous pouvez également introduire une réclamation auprès de la
-            <strong>CNIL</strong> (Commission Nationale de l'Informatique et des Libertés) :
-            <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer" class="text-primary-600 hover:underline">www.cnil.fr</a>.
+          <p class="text-gray-600 leading-relaxed">
+            Vous pouvez exercer vos droits à tout moment par email :
+            <a href="mailto:direction@enr2france.com" class="text-primary-600 hover:underline">direction@enr2france.com</a>.
           </p>
         </section>
 
         <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">9. Cookies</h2>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">9. Cookies et site internet</h2>
           <p class="text-gray-600 leading-relaxed">
-            Le site <strong>enr2france.fr</strong> peut utiliser des cookies techniques nécessaires à son bon fonctionnement.
-            Ces cookies ne collectent aucune donnée personnelle à des fins publicitaires.
-          </p>
-          <p class="text-gray-600 leading-relaxed mt-3">
-            Vous pouvez configurer votre navigateur pour refuser les cookies ou être alerté lorsque des cookies
-            sont envoyés. Notez cependant que certaines parties du site pourraient ne pas fonctionner correctement
-            sans cookies.
-          </p>
-        </section>
-
-        <section class="mb-10">
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">10. Sécurité</h2>
-          <p class="text-gray-600 leading-relaxed">
-            ENR2France met en œuvre les mesures techniques et organisationnelles appropriées pour garantir un
-            niveau de sécurité adapté au risque, conformément à l'article 32 du RGPD. Le site utilise le
-            protocole HTTPS pour sécuriser les échanges de données.
+            Le site internet d'ENR 2 FRANCE peut utiliser des cookies à des fins de fonctionnement et de statistiques.
+            L'utilisateur peut configurer son navigateur pour refuser les cookies.
           </p>
         </section>
 
         <section>
-          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">11. Modification de la politique</h2>
+          <h2 class="text-2xl font-bold font-heading text-gray-900 mb-4">10. Droit applicable</h2>
           <p class="text-gray-600 leading-relaxed">
-            ENR2France se réserve le droit de modifier la présente politique de confidentialité à tout moment.
-            Les modifications prendront effet dès leur publication sur le site. Nous vous invitons à consulter
-            régulièrement cette page.
+            La présente politique de confidentialité est régie par le droit français.
+            En cas de litige, les tribunaux compétents du ressort du siège social seront seuls compétents.
           </p>
         </section>
       </article>
@@ -145,9 +164,9 @@
 import { useHead } from '@unhead/vue'
 
 useHead({
-  title: 'Politique de confidentialité — ENR2France',
+  title: 'Politique de confidentialité — ENR 2 FRANCE',
   meta: [
-    { name: 'description', content: 'Politique de confidentialité du site ENR2France. Informations sur la collecte et le traitement de vos données personnelles.' },
+    { name: 'description', content: 'Politique de confidentialité d\'ENR 2 FRANCE. Informations sur la collecte et le traitement de vos données personnelles conformément au RGPD.' },
     { name: 'robots', content: 'noindex, follow' },
   ],
 })

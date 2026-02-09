@@ -2,17 +2,18 @@
   <section id="services" class="py-20 md:py-28 bg-white">
     <div class="section-container">
       <!-- Header -->
-      <div class="text-center mb-16">
+      <div class="text-center mb-6">
         <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Nos services</span>
-        <h2 class="section-title mb-4">Une expertise complète<br class="hidden md:block" /> à votre service</h2>
+        <h2 class="section-title mb-4">Une expertise complète au service de<br class="hidden md:block" /> votre performance énergétique</h2>
         <p class="section-subtitle mx-auto">
-          Nous transformons la complexité de vos factures énergétiques en économies concrètes. 
-          Notre équipe d'experts passe au crible chaque ligne de vos factures.
+          Chez ENR&nbsp;2&nbsp;FRANCE, nous analysons, décodons et récupérons chaque euro indûment facturé
+          afin de transformer vos dépenses énergétiques en véritables leviers d'économies,
+          vous permettant de récupérer de la trésorerie.
         </p>
       </div>
 
       <!-- Service cards -->
-      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+      <div class="grid md:grid-cols-2 gap-6 md:gap-8 mb-16">
         <article v-for="(service, index) in services" :key="index" class="card group hover:-translate-y-2">
           <div class="w-14 h-14 rounded-xl bg-gradient-to-br mb-6 flex items-center justify-center"
                :class="service.gradient">
@@ -20,7 +21,18 @@
           </div>
           <h3 class="text-xl font-bold font-heading text-gray-900 mb-3">{{ service.title }}</h3>
           <p class="text-gray-600 leading-relaxed">{{ service.description }}</p>
+          <p v-if="service.extra" class="text-gray-500 text-sm leading-relaxed mt-2 italic">{{ service.extra }}</p>
         </article>
+      </div>
+
+      <!-- Bottom banner -->
+      <div class="bg-gradient-to-r from-primary-50 to-accent-50 rounded-2xl p-8 md:p-10 text-center border border-primary-100">
+        <p class="text-lg md:text-xl font-heading font-semibold text-gray-800 mb-2">
+          Jusqu'à 5 ans de factures analysées. Des remboursements à la clé.
+        </p>
+        <p class="text-gray-600 max-w-2xl mx-auto">
+          Nous identifions les erreurs de facturation et lançons les procédures pour récupérer chaque euro injustement payé.
+        </p>
       </div>
     </div>
   </section>
@@ -30,26 +42,27 @@
 const services = [
   {
     icon: '🔍',
-    title: "Analyse d'historique",
-    description: "Nous examinons jusqu'à 5 ans de factures pour identifier toutes les anomalies et erreurs de facturation de gaz et d'électricité.",
+    title: "Analyse approfondie de votre historique énergétique",
+    description: "Nos équipes auditent jusqu'à 5 ans de facturation pour détecter chaque anomalie tarifaire, contractuelle ou fiscale et engager la récupération des trop-perçus.",
     gradient: 'from-primary-100 to-primary-200',
   },
   {
     icon: '⚠️',
-    title: "Détection d'erreurs",
-    description: "Tarifs incorrects, puissances surdimensionnées, taxes mal appliquées... Nous traquons chaque centime perdu sur vos factures.",
+    title: "Détection systématique des anomalies",
+    description: "Nous passons au crible l'ensemble de vos contrats et factures : erreurs de consommations, erreurs tarifaires, options contractuelles inadaptées, taxes mal calculées ou surfacturations techniques.",
+    extra: "Chaque anomalie détectée devient une opportunité de récupération financière.",
     gradient: 'from-accent-100 to-accent-200',
   },
   {
     icon: '📊',
-    title: 'Optimisation tarifaire',
-    description: "Nous identifions le contrat le plus adapté à votre profil de consommation réel pour réduire vos coûts énergétiques futurs.",
+    title: "Optimisation de vos contrats énergétiques",
+    description: "Grâce à l'étude précise de vos courbes de charge et de vos besoins réels, nous déterminons l'offre fournisseur et la structure tarifaire les plus performantes pour réduire durablement vos factures.",
     gradient: 'from-primary-100 to-accent-100',
   },
   {
     icon: '💰',
-    title: 'Récupération des trop-perçus',
-    description: "Nous gérons les démarches de réclamation auprès de vos fournisseurs d'énergie jusqu'à obtention du remboursement intégral.",
+    title: "Récupération intégrale des montants surfacturés",
+    description: "Nos équipes gèrent pour votre compte l'ensemble des procédures administratives, techniques et juridiques auprès des fournisseurs afin d'obtenir le remboursement des trop-perçus identifiés.",
     gradient: 'from-green-100 to-emerald-200',
   },
 ]
