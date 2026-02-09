@@ -10,6 +10,6 @@ services:
     container_name: enr2france
     restart: unless-stopped
     ports:
-      - "8080:80"
+      - "10000:80"
     env_file:
       - .env
