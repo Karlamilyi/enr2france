@@ -78,10 +78,15 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { useRoute } from 'vue-router'
 
-const scrolled = ref(false)
+const route = useRoute()
+const scrollY = ref(0)
 const mobileOpen = ref(false)
+
+const isHome = computed(() => route.path === '/')
+const scrolled = computed(() => !isHome.value || scrollY.value > 50)
 
 const navLinks = [
   { label: 'Services', href: '/#services' },
@@ -92,7 +97,7 @@ const navLinks = [
 ]
 
 function handleScroll() {
-  scrolled.value = window.scrollY > 50
+  scrollY.value = window.scrollY
 }
 
 onMounted(() => {
