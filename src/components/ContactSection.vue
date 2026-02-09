@@ -1,0 +1,180 @@
+<template>
+  <section id="contact" class="py-20 md:py-28 bg-gradient-to-br from-gray-50 to-primary-50">
+    <div class="section-container">
+      <!-- Header -->
+      <div class="text-center mb-16">
+        <span class="inline-block text-primary-600 font-semibold text-sm uppercase tracking-wider mb-4">Contact</span>
+        <h2 class="section-title mb-4">Prêt à récupérer vos trop-perçus ?</h2>
+        <p class="section-subtitle mx-auto">
+          Demandez votre audit gratuit et sans engagement. Nos experts analysent vos factures et vous présentent le potentiel d'économies.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-10">
+        <!-- Form -->
+        <div class="lg:col-span-3">
+          <form @submit.prevent="handleSubmit" class="card !p-8 md:!p-10">
+            <h3 class="text-2xl font-bold font-heading text-gray-900 mb-8">Demandez votre audit gratuit</h3>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label for="fullName" class="block text-sm font-medium text-gray-700 mb-2">Nom complet <span class="text-red-500">*</span></label>
+                <input
+                  id="fullName"
+                  v-model="form.fullName"
+                  type="text"
+                  required
+                  placeholder="Jean Dupont"
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 outline-none transition-all"
+                />
+              </div>
+              <div>
+                <label for="organization" class="block text-sm font-medium text-gray-700 mb-2">Organisation <span class="text-red-500">*</span></label>
+                <input
+                  id="organization"
+                  v-model="form.organization"
+                  type="text"
+                  required
+                  placeholder="Nom de votre structure"
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 outline-none transition-all"
+                />
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email professionnel <span class="text-red-500">*</span></label>
+                <input
+                  id="email"
+                  v-model="form.email"
+                  type="email"
+                  required
+                  placeholder="jean@entreprise.fr"
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 outline-none transition-all"
+                />
+              </div>
+              <div>
+                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Téléphone</label>
+                <input
+                  id="phone"
+                  v-model="form.phone"
+                  type="tel"
+                  placeholder="06 12 34 56 78"
+                  class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 outline-none transition-all"
+                />
+              </div>
+            </div>
+
+            <div class="mb-6">
+              <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Votre message <span class="text-red-500">*</span></label>
+              <textarea
+                id="message"
+                v-model="form.message"
+                required
+                rows="4"
+                placeholder="Décrivez-nous vos besoins : type de structure, nombre de sites, fournisseur actuel..."
+                class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 outline-none transition-all resize-y"
+              ></textarea>
+            </div>
+
+            <div class="mb-8">
+              <label class="flex items-start gap-3 cursor-pointer">
+                <input v-model="form.consent" type="checkbox" required class="mt-1 w-4 h-4 text-primary-600 rounded border-gray-300 focus:ring-primary-500" />
+                <span class="text-sm text-gray-600">
+                  En soumettant ce formulaire, vous acceptez d'être contacté par notre équipe. Vos données sont traitées conformément à notre
+                  <router-link to="/politique-de-confidentialite" class="text-primary-600 hover:underline">politique de confidentialité</router-link>.
+                </span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary w-full text-lg" :disabled="submitted">
+              <template v-if="!submitted">
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                Demander mon audit gratuit
+              </template>
+              <template v-else>
+                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                Demande envoyée !
+              </template>
+            </button>
+          </form>
+        </div>
+
+        <!-- Sidebar -->
+        <div class="lg:col-span-2 space-y-6">
+          <!-- Info box -->
+          <div class="card !bg-white">
+            <h3 class="text-lg font-bold font-heading text-gray-900 mb-4 flex items-center gap-2">
+              <span>📄</span> Documents utiles
+            </h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Vos factures d'énergie (gaz et/ou électricité) et contrats fournisseurs des 5 dernières années nous seront utiles.
+              Vous pourrez nous les transmettre après notre premier échange.
+            </p>
+          </div>
+
+          <!-- Contact direct -->
+          <div class="card !bg-white">
+            <h3 class="text-lg font-bold font-heading text-gray-900 mb-4">Contactez-nous directement</h3>
+            <div class="space-y-4">
+              <a href="mailto:contact@enr2france.fr" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <span class="text-sm font-medium">contact@enr2france.fr</span>
+              </a>
+              <a href="tel:+33100000000" class="flex items-center gap-3 text-gray-600 hover:text-primary-600 transition-colors">
+                <div class="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <svg class="w-5 h-5 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <span class="text-sm font-medium">01 00 00 00 00</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Why choose us -->
+          <div class="card !bg-gradient-to-br !from-primary-600 !to-accent-700 !border-0 text-white">
+            <h3 class="text-lg font-bold font-heading mb-4">Pourquoi choisir ENR2France ?</h3>
+            <ul class="space-y-3">
+              <li v-for="(reason, index) in reasons" :key="index" class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-primary-200 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                <span class="text-sm text-white/90">{{ reason }}</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>
+
+<script setup>
+import { ref, reactive } from 'vue'
+
+const submitted = ref(false)
+const form = reactive({
+  fullName: '',
+  organization: '',
+  email: '',
+  phone: '',
+  message: '',
+  consent: false,
+})
+
+const reasons = [
+  'Audit 100% gratuit et sans engagement',
+  'Rémunération au succès uniquement',
+  'Plus de 500 audits réalisés',
+  'Experts certifiés en énergie',
+  'Accompagnement de A à Z',
+]
+
+function handleSubmit() {
+  // In production, send to API / email service
+  submitted.value = true
+  setTimeout(() => {
+    submitted.value = false
+    Object.assign(form, { fullName: '', organization: '', email: '', phone: '', message: '', consent: false })
+  }, 5000)
+}
+</script>
