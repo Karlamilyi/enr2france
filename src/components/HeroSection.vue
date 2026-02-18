@@ -19,7 +19,7 @@
           <h1 class="text-3xl xs:text-4xl sm:text-4xl md:text-5xl lg:text-5xl xl:text-5xl font-bold font-heading text-white leading-tight mb-4 sm:mb-6">
             Vous avez trop payé votre énergie.
             <span class="block text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-accent-400">
-              Enr2France récupère le trop-perçu chez les fournisseurs.
+              ENR 2 FRANCE récupère le trop-perçu chez les fournisseurs.
             </span>
           </h1>
 
