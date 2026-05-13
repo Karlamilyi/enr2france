@@ -1,6 +1,7 @@
 <template>
   <header
-    class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"
+    class="fixed left-0 right-0 z-50 transition-all duration-300"
+    :style="{ top: bannerHeight + 'px' }"
     :class="scrolled ? 'bg-white/95 backdrop-blur-md shadow-md' : 'bg-transparent'"
   >
     <nav class="section-container flex items-center justify-between h-16 sm:h-18 md:h-20" aria-label="Navigation principale">
@@ -78,6 +79,7 @@
 </template>
 
 <script setup>
+const { bannerHeight = 0 } = defineProps({ bannerHeight: { type: Number, default: 0 } })
 import { ref, computed, onMounted, onUnmounted } from 'vue'
 import { useRoute } from 'vue-router'
 
