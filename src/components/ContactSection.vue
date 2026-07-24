@@ -83,6 +83,51 @@
               ></textarea>
             </div>
 
+            <div class="mb-4 sm:mb-6">
+              <label class="block text-sm font-medium text-gray-700 mb-1.5 sm:mb-2">
+                Documents à joindre <span class="text-gray-400 font-normal">(optionnel)</span>
+              </label>
+              <p class="text-xs text-gray-500 mb-3">
+                PDF, JPG ou PNG — {{ MAX_FILES_PER_CATEGORY }} fichiers max par catégorie, {{ formattedMaxSize }} au total.
+              </p>
+              <div class="grid grid-cols-2 gap-2 sm:gap-3">
+                <div v-for="cat in documentCategories" :key="cat.key">
+                  <button
+                    type="button"
+                    @click="triggerFileInput(cat.key)"
+                    class="w-full flex items-center gap-2 px-3 py-2.5 rounded-xl border border-dashed border-gray-300 hover:border-primary-500 hover:bg-primary-50/50 text-xs sm:text-sm font-medium text-gray-700 transition-all"
+                  >
+                    <svg class="w-4 h-4 flex-shrink-0 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.485 8.486L20.5 13" /></svg>
+                    <span class="truncate">{{ cat.label }}</span>
+                    <span
+                      v-if="files[cat.key].length"
+                      class="ml-auto inline-flex items-center justify-center w-5 h-5 rounded-full bg-primary-600 text-white text-[10px] font-bold flex-shrink-0"
+                    >{{ files[cat.key].length }}</span>
+                  </button>
+                  <input
+                    type="file"
+                    multiple
+                    accept=".pdf,.jpg,.jpeg,.png"
+                    class="hidden"
+                    :ref="el => setFileInputRef(cat.key, el)"
+                    @change="onFilesSelected(cat.key, $event)"
+                  />
+                  <ul v-if="files[cat.key].length" class="mt-1.5 space-y-1">
+                    <li
+                      v-for="(f, idx) in files[cat.key]"
+                      :key="idx"
+                      class="flex items-center justify-between gap-2 text-[11px] text-gray-500 bg-gray-50 rounded-lg px-2 py-1"
+                    >
+                      <span class="truncate">{{ f.name }}</span>
+                      <button type="button" @click="removeFile(cat.key, idx)" class="text-gray-400 hover:text-red-500 flex-shrink-0">✕</button>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+              <p v-if="fileError" class="mt-2 text-xs text-red-600 font-medium">{{ fileError }}</p>
+              <p v-else-if="totalSize > 0" class="mt-2 text-xs text-gray-400">{{ formattedTotalSize }} / {{ formattedMaxSize }} utilisés</p>
+            </div>
+
             <div class="mb-5 sm:mb-8">
               <label class="flex items-start gap-2 sm:gap-3 cursor-pointer">
                 <input v-model="form.consent" type="checkbox" required class="mt-1 w-4 h-4 text-primary-600 rounded border-gray-300 focus:ring-primary-500" />
@@ -93,7 +138,7 @@
               </label>
             </div>
 
-            <button type="submit" class="btn-primary w-full text-base sm:text-lg" :disabled="submitted || sending">
+            <button type="submit" class="btn-primary w-full text-base sm:text-lg" :disabled="submitted || sending || !!fileError">
               <template v-if="sending">
                 <svg class="w-5 h-5 mr-2 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"/></svg>
                 Envoi en cours…
@@ -124,7 +169,7 @@
             </h3>
             <p class="text-gray-600 text-sm leading-relaxed">
               Vos factures d'énergie (gaz et/ou électricité) et contrats fournisseurs des dernières années nous seront utiles.
-              Vous pourrez nous les transmettre après notre premier échange.
+              Vous pouvez les joindre directement au formulaire ci-contre, ou nous les transmettre après notre premier échange si vos fichiers sont trop volumineux.
             </p>
           </div>
 
@@ -164,7 +209,7 @@
 </template>
 
 <script setup>
-import { ref, reactive } from 'vue'
+import { ref, reactive, computed } from 'vue'
 import emailjs from '@emailjs/browser'
 
 const EMAILJS_SERVICE_ID  = import.meta.env.VITE_EMAILJS_SERVICE_ID
@@ -184,6 +229,108 @@ const form = reactive({
   consent: false,
 })
 
+// Nombre max de fichiers par catégorie -> détermine le nombre de slots
+// "Attachment" à créer dans le template EmailJS (voir docs/emailjs-template-setup.md).
+const MAX_FILES_PER_CATEGORY = 2
+
+// Taille totale (texte + pièces jointes encodées en base64) autorisée par EmailJS.
+// Plan gratuit = 500 Ko. Passez à 2 Mo (Personal) ou 30 Mo (Business) si vous upgradez :
+// https://www.emailjs.com/pricing/
+const MAX_TOTAL_SIZE = 500 * 1024
+
+const documentCategories = [
+  { key: 'electricite', label: 'Factures électricité' },
+  { key: 'gaz', label: 'Factures gaz' },
+  { key: 'contrats', label: "Contrats fournisseur" },
+  { key: 'autres', label: 'Autres documents' },
+]
+
+const files = reactive({
+  electricite: [],
+  gaz: [],
+  contrats: [],
+  autres: [],
+})
+
+const fileError = ref('')
+const fileInputRefs = {}
+
+function setFileInputRef(key, el) {
+  if (el) fileInputRefs[key] = el
+}
+
+function triggerFileInput(key) {
+  fileInputRefs[key]?.click()
+}
+
+function formatSize(bytes) {
+  return bytes < 1024 * 1024 ? `${Math.round(bytes / 1024)} Ko` : `${(bytes / 1024 / 1024).toFixed(1)} Mo`
+}
+
+const totalSize = computed(() =>
+  Object.values(files).reduce((sum, list) => sum + list.reduce((s, f) => s + f.size, 0), 0),
+)
+const formattedMaxSize = computed(() => formatSize(MAX_TOTAL_SIZE))
+const formattedTotalSize = computed(() => formatSize(totalSize.value))
+
+function onFilesSelected(key, event) {
+  fileError.value = ''
+  const selected = Array.from(event.target.files || [])
+  event.target.value = '' // permet de resélectionner le même fichier après une suppression
+
+  const label = documentCategories.find((c) => c.key === key).label
+  const available = MAX_FILES_PER_CATEGORY - files[key].length
+  if (available <= 0) {
+    fileError.value = `Maximum ${MAX_FILES_PER_CATEGORY} fichiers pour "${label}".`
+    return
+  }
+
+  const toAdd = selected.slice(0, available)
+  const prospectiveSize = totalSize.value + toAdd.reduce((s, f) => s + f.size, 0)
+  if (prospectiveSize > MAX_TOTAL_SIZE) {
+    fileError.value = `La taille totale des documents dépasse la limite autorisée (${formattedMaxSize.value}).`
+    return
+  }
+
+  files[key].push(...toAdd)
+}
+
+function removeFile(key, index) {
+  files[key].splice(index, 1)
+  fileError.value = ''
+}
+
+function fileToDataUrl(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader()
+    reader.onload = () => resolve(reader.result)
+    reader.onerror = reject
+    reader.readAsDataURL(file)
+  })
+}
+
+// Construit les paramètres attachment_<categorie>_<slot> / attachment_<categorie>_<slot>_filename
+// attendus par le template EmailJS, plus un résumé texte lisible dans le corps de l'email.
+async function buildAttachmentParams() {
+  const params = {}
+  const summaryLines = []
+
+  for (const cat of documentCategories) {
+    const list = files[cat.key]
+    summaryLines.push(`${cat.label} : ${list.length ? list.map((f) => f.name).join(', ') : 'aucun fichier'}`)
+
+    for (let i = 0; i < MAX_FILES_PER_CATEGORY; i++) {
+      const slot = `attachment_${cat.key}_${i + 1}`
+      const file = list[i]
+      params[slot] = file ? await fileToDataUrl(file) : ''
+      params[`${slot}_filename`] = file ? file.name : ''
+    }
+  }
+
+  params.documents_summary = summaryLines.join('\n')
+  return params
+}
+
 const reasons = [
   'Audit 100 % gratuit',
   'Sans engagement',
@@ -194,11 +341,12 @@ const reasons = [
 ]
 
 async function handleSubmit() {
-  if (sending.value) return
+  if (sending.value || fileError.value) return
   sending.value = true
   error.value = false
 
   try {
+    const attachmentParams = await buildAttachmentParams()
     await emailjs.send(
       EMAILJS_SERVICE_ID,
       EMAILJS_TEMPLATE_ID,
@@ -208,11 +356,13 @@ async function handleSubmit() {
         reply_to: form.email,
         phone: form.phone || 'Non renseigné',
         message: form.message,
+        ...attachmentParams,
       },
       EMAILJS_PUBLIC_KEY,
     )
     submitted.value = true
     Object.assign(form, { fullName: '', organization: '', email: '', phone: '', message: '', consent: false })
+    Object.keys(files).forEach((key) => { files[key] = [] })
     setTimeout(() => { submitted.value = false }, 6000)
   } catch (err) {
     console.error('EmailJS error:', err)
