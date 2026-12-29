@@ -1,0 +1,25 @@
+[Unit]
+Description=ENR 2 FRANCE - site et API d'audit
+After=network.target
+
+[Service]
+Type=simple
+User=enr2france
+Group=enr2france
+WorkingDirectory=/opt/enr2france
+# Adapter /usr/bin/node si Node 24 a été installé ailleurs.
+ExecStart=/usr/bin/node --env-file=/opt/enr2france/.env /opt/enr2france/server/index.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=35
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+StateDirectory=enr2france
+StateDirectoryMode=0700
+ReadWritePaths=/var/lib/enr2france
+
+[Install]
+WantedBy=multi-user.target

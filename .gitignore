@@ -1,33 +1,11 @@
-# Dependencies
-node_modules/
-venv/
-env/
-.venv/
-
-# Build outputs
-dist/
-build/
-*.egg-info/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Environment
 .env
-.env.local
-
-# Logs
+.env.*
+!.env.example
+node_modules/
+data/
+backups/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
 *.log
-npm-debug.log*
-
-# Temporary files
-*.tmp
-.cache/
+.DS_Store
